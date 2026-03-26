@@ -1,0 +1,18 @@
+{
+  "telegram": {
+    "api_id": "YOUR_API_ID",
+    "api_hash": "YOUR_API_HASH",
+    "session_name": "my_session",
+    "proxy": {
+      "enabled": false,
+      "type": "socks5",
+      "host": "localhost",
+      "port": 7890
+    }
+  },
+  "web": {
+    "host": "127.0.0.1",
+    "port": 5001,
+    "debug": false
+  }
+}

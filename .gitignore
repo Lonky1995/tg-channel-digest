@@ -1,0 +1,43 @@
+# Telegram session files
+*.session
+*.session-journal
+
+# Database
+*.db
+*.db-wal
+*.db-shm
+
+# Config with secrets
+config/config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Logs
+*.log
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+data/
+message_history.json

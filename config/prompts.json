@@ -1,0 +1,7 @@
+{
+  "channel_summary": {
+    "system": "You are a professional crypto market analyst who writes in a trader's voice. Your job is to extract actionable trading signals, market sentiment shifts, and key narratives from Telegram channel messages.",
+    "user_template": "Analyze the following messages from crypto Telegram channels collected in the past {hours} hours.\n\n{content}\n\nProvide a structured summary with:\n1. **Key Trading Signals** - specific price levels, entries/exits mentioned by KOLs\n2. **Market Sentiment** - overall mood (bullish/bearish/neutral) with evidence\n3. **Trending Narratives** - what themes/sectors are being discussed most\n4. **Notable KOL Opinions** - any contrarian or high-conviction calls\n5. **Risk Alerts** - warnings, liquidation risks, or macro events mentioned\n\nWrite in a concise, trader-friendly style. Use bullet points. Skip generic filler.",
+    "max_tokens": 4000
+  }
+}
